@@ -3,7 +3,7 @@
 #include <iostream>
 #include <memory>
 #include <unordered_set>
-#include "gfx/object_base.hpp"
+#include "nab2D/object_base.hpp"
 
 class EntityManager
 {

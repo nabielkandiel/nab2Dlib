@@ -1,8 +1,8 @@
-#include "gfx/collidable_base.hpp"
+#include "nab2D/collidable_base.hpp"
 
 #include <memory>
 
-#include "gfx/collision_manager.hpp"
+#include "nab2D/collision_manager.hpp"
 
 CollidableBase::CollidableBase(CollisionManager &manager)
     : collision_manager(std::addressof(manager))

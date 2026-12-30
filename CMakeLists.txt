@@ -13,7 +13,7 @@ if(NOT TARGET SDL3_ttf::SDL3_ttf)
     add_subdirectory(vendored/SDL_ttf EXCLUDE_FROM_ALL SYSTEM)
 endif()
 
-add_library(gfx STATIC
+add_library(nab2D STATIC
     src/texture.cpp
     src/text.cpp
     src/shapes.cpp
@@ -21,10 +21,10 @@ add_library(gfx STATIC
     src/collidable_base.cpp
     src/collision_manager.cpp)
 
-target_compile_features(gfx PUBLIC cxx_std_23)
+target_compile_features(nab2D PUBLIC cxx_std_23)
 
-target_include_directories(gfx PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/include)
+target_include_directories(nab2D PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/include)
 
-target_link_libraries(gfx
+target_link_libraries(nab2D
     PUBLIC SDL3::SDL3 SDL3_ttf::SDL3_ttf
     PRIVATE SDL3_image::SDL3_image)

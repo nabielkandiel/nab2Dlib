@@ -1,4 +1,4 @@
-#include "gfx/collision_manager.hpp"
+#include "nab2D/collision_manager.hpp"
 
 #include <algorithm>
 #include <cmath>

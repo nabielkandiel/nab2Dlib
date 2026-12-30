@@ -1,5 +1,5 @@
-#include "gfx/object_base.hpp"
-#include "gfx/entity_manager.hpp"
+#include "nab2D/object_base.hpp"
+#include "nab2D/entity_manager.hpp"
 
 #include <memory>
 

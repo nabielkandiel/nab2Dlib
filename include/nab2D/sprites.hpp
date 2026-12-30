@@ -4,7 +4,7 @@
 #include <concepts>
 #include <span>
 #include <utility>
-#include "gfx/texture.hpp"
+#include "nab2D/texture.hpp"
 
 struct GridDimensions
 {

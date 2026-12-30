@@ -2,8 +2,8 @@
 
 #include <SDL3_ttf/SDL_ttf.h>
 #include <string>
-#include "gfx/font.hpp"
-#include "gfx/texture.hpp"
+#include "nab2D/font.hpp"
+#include "nab2D/texture.hpp"
 
 class Text
 {

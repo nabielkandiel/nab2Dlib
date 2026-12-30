@@ -1,7 +1,7 @@
 #pragma once
 
 #include <vector>
-#include "gfx/collidable_base.hpp"
+#include "nab2D/collidable_base.hpp"
 
 class CollisionManager
 {

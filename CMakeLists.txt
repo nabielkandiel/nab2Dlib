@@ -1,16 +1,16 @@
 cmake_minimum_required(VERSION 3.30)
 project(nab2Dlib LANGUAGES CXX)
 
-# Use the SDL targets of the parent project if it already added them (e.g. as
-# submodules), otherwise look for an installed SDL.
+# SDL comes from the submodules in vendored/, unless the parent project already
+# added its own copy. SYSTEM keeps warning flags from firing on SDL's headers.
 if(NOT TARGET SDL3::SDL3)
-    find_package(SDL3 REQUIRED CONFIG)
-endif()
-if(NOT TARGET SDL3_ttf::SDL3_ttf)
-    find_package(SDL3_ttf REQUIRED CONFIG)
+    add_subdirectory(vendored/SDL EXCLUDE_FROM_ALL SYSTEM)
 endif()
 if(NOT TARGET SDL3_image::SDL3_image)
-    find_package(SDL3_image REQUIRED CONFIG)
+    add_subdirectory(vendored/SDL3_Image EXCLUDE_FROM_ALL SYSTEM)
+endif()
+if(NOT TARGET SDL3_ttf::SDL3_ttf)
+    add_subdirectory(vendored/SDL_ttf EXCLUDE_FROM_ALL SYSTEM)
 endif()
 
 add_library(gfx STATIC

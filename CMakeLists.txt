@@ -17,7 +17,9 @@ add_library(gfx STATIC
     src/texture.cpp
     src/text.cpp
     src/shapes.cpp
-    src/object_base.cpp)
+    src/object_base.cpp
+    src/collidable_base.cpp
+    src/collision_manager.cpp)
 
 target_compile_features(gfx PUBLIC cxx_std_23)
 
